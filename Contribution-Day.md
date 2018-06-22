@@ -1,0 +1,1 @@
+Here the [link](https://drive.google.com/open?id=17F5HkuIjgl-7ui37_m3j8I5f9ekMlCqX) for downloading Magento 1 database and media files. Which can be used during Magento Contribution Day on 22 of Jun in Kiev
