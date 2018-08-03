@@ -27,4 +27,4 @@ There are the following branches in the repository:
 
 ## Contact Information
 * Community Slack channel [#data-migration-tool](https://magentocommeng.slack.com/messages/CBCB03C85/) 
-* 
+* [Viktor Rad](https://github.com/victor-v-rad) development and maintenance of the project
