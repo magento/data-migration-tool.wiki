@@ -1,4 +1,4 @@
-The Data Migration Tool project enables merchants to upgrade their Magento 1 stores to the latest version of Magento 2 by transferring database data.
+The Data Migration Tool project enables merchants to upgrade their Magento 1 store to the latest version of Magento 2 by transferring database data. Read [Data Migration Guide](https://devdocs.magento.com/guides/v2.2/migration/bk-migration-guide.html) for more information.
 
 ## Reporting issue rules
 
