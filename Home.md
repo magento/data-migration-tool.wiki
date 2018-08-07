@@ -20,7 +20,7 @@ The Data Migration Tool project enables merchants to upgrade their Magento 1 sto
 
 ## Issue Labels
 
-* **acknowledged** + **bug** means an issue is reproducible with clear steps and caused by the tool. 
+* **acknowledged** + **bug** means an issue is reproducible with clear steps and caused by the tool
 * **improvement** enhancement of existing feature
 * **feature request** new feature to develop
 * **up for grabs** new feature or enhancement to develop by community
