@@ -12,7 +12,7 @@ The Data Migration Tool project enables merchants to upgrade their Magento 1 sto
 * New ideas for improvements can be outlined in [new issue](https://github.com/magento/data-migration-tool/issues) and discussed in community Slack channel [#data-migration-tool](https://magentocommeng.slack.com/messages/CBCB03C85/) 
 * Pull requests (PRs) must be accompanied by a meaningful description of their purpose. Comprehensive descriptions increase the chances of a pull request being merged quickly and without additional clarification requests
 * Commits must be accompanied by meaningful commit messages
-* Contributions must adhere to the [Magento coding standards](https://devdocs.magento.com/guides/v2.2/coding-standards/bk-coding-standards.html).
+* Contributions must adhere to the [Magento coding standards](https://devdocs.magento.com/guides/v2.2/coding-standards/bk-coding-standards.html)
 
 ## Issues Board
 
