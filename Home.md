@@ -25,7 +25,7 @@ The Data Migration Tool project enables merchants to upgrade their Magento 1 sto
 * **feature request** new feature to develop
 * **up for grabs** new feature or enhancement to develop by community
 * **question** means question
-* **needs update** issue misses important information from creator for reproducing on it
+* **needs update** issue misses important information from reporter for reproducing on it
 
 ## Repository
 There are the following branches in the repository:
