@@ -32,6 +32,4 @@ There are the following branches in the repository:
 
 * **2.3-develop** - current development branch for the bug-fixes and improvements which are going to be released in next patch version
 * **master** - stable branch with the latest release
-
-## Contact Information
-* Community Slack channel [#data-migration-tool](https://magentocommeng.slack.com/messages/CBCB03C85/) 
+ 
