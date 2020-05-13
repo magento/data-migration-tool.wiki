@@ -2,6 +2,7 @@ The Data Migration Tool project enables merchants to upgrade their Magento 1 sto
 
 ## Reporting issue rules
 
+* Reported issues in this project are supported mainly by Magento community. Please submit a support ticket here https://magento.com/contact-us if you migrate to Magento 2 Commerce
 * Before reporting new issue try to find a similar [among existing](https://github.com/magento/data-migration-tool/issues)
 * Use [template](https://github.com/magento/data-migration-tool/blob/2.3-develop/.github/PULL_REQUEST_TEMPLATE.md) which appears while creating new issue for better description
 
