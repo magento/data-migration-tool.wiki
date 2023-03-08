@@ -1,0 +1,1 @@
+[Code of Conduct](https://github.com/magento-commerce/data-migration-tool/blob/2.4-develop/.github/CODE_OF_CONDUCT.md)
